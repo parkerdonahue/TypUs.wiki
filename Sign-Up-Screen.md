@@ -17,5 +17,11 @@ There is also a "Save Details" switch which takes advantage of Thunkable's store
 
 <img src="https://github.com/parkerdonahue/TypUs/assets/114709842/e7b18034-d8c3-4e61-9186-513fae8862ee" alt="signupindetails"/>
 
+### Freeplay
+Typus users are not required to sign into an account to play the game, rather they can press the freeplay button and a random ID from 1000000-9999999 will be generated for them and stored on the device. Once again, Thunkable stored variables are used to save this ID locally to the device and allow data entries to be written to an account. However, as this is ID is locally stored, users cannot access their data from freeplay if they use a different device.
 
+## Backend
+Regarding the profile screen, Typus takes advantage of Google Firebase's authentication system and real-time database. Information about the database can be found in its own section. Firebase authentication allows users to create profiles with their email and sign into their Typus account from any device. It also allows us to manage accounts such as resetting passwords or closing accounts, giving the us the developers total control over those who sign up for accounts.
+
+Alongside signing up for the app, a Thunkable app variable called userID is also set to whatever the Firebase login assigns the user profile's ID to. This is a 28 character string consisting of letters and numbers and can look as such "oQeevgU270Qc6HGcv8jmHoy8PLu2". However, end users will never know what this ID is. When signing in for the first time, this userID generates an object in the user object of the database, creating a spot where data entries can be written for a specific user. This will be further elaborated on in the database page, detailing the format of the database and how things are stored.
 
