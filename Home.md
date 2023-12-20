@@ -7,4 +7,4 @@ When it comes to typing on a mobile device, there are not many services out ther
 * Accessible for a wide variety of users
 
 ## Navigation
-This wiki is broken up into each screen of the Typus app as well as backend services, with each page describing their functionality and how it can be changed. The links below will take you to the respective page that details the info for each part of the Typus app.
+This wiki is broken up into each screen of the Typus app as well as backend services, with each page describing their functionality and how it can be changed. The sidebar will take you the relevant screens and information needed to understand each part of our app.
