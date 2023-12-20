@@ -22,6 +22,8 @@ When opening the screen, Thunkable looks through the Firebase real-time database
 
 <img src="https://github.com/parkerdonahue/TypUs/assets/114709842/c57d9f57-9014-473e-a5ee-3cafcff5c255" alt="usernamep2" wid=700/>
 
+An important note about the entries object is that it is made with another object inside of it in order to allow other objects to be created within that object. This is due to a limitation that an object assigned to null cannot have more objects assigned to them.
+
 ### Display Daily Results
 In order to display the data from the completed daily entry, Thunkable looks to find if there exists a object with the current date and can e found in the entries object in the userID object in the users object. More simply, it looks for a cloud variable called "users/[userID]/entries/[date]" and if such an object exists, it will display its corresponding data on a label.
 
